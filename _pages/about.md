@@ -68,7 +68,7 @@ author_profile: false
     <div class="paper-meta">Joint with <a href="https://felipesnetto.github.io/index.html">Felipe Netto</a> (Bank of England).</div>
     <input type="checkbox" id="abs-liq" class="abs-toggle" hidden>
     <span class="paper-links">[<label for="abs-liq" class="abs-link" data-umami-event="liquidity-abstract">Abstract</label>]</span>
-    <div class="abstract"><p>Small firms draw on several sources of liquidity, including cash, credit cards, credit lines and term loans, but these are rarely observed together for the same firm. This project uses UK data that record SMEs’ accounts with banks and non-banks, from current accounts and credit cards to credit lines and term loans. With these data, it explores how firms respond to liquidity shocks across products and lenders, and whether some firms end up relying on more expensive sources such as credit cards. The Basel 3.1 capital charge on unused credit limits may also offer a way to study how changes in the supply of this liquidity insurance affect SMEs.</p></div>
+    <div class="abstract"><p>Small firms draw on several sources of liquidity, including cash, credit cards and term loans, but these are rarely observed together for the same firm. This project uses UK data that record SMEs’ accounts with banks and non-banks, from current accounts and credit cards to term loans. With these data, it explores how firms respond to liquidity shocks across products and lenders, and whether some firms end up relying on more expensive sources such as credit cards. The Basel 3.1 capital charge on unused credit limits may also offer a way to study how changes in the supply of this liquidity insurance affect SMEs.</p></div>
   </div>
 
   <div class="paper-entry">
